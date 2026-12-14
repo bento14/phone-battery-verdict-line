@@ -12,20 +12,21 @@ Entry for the make.fun bounty
 ## The entry
 
 ```
-I'm at 3%, and the only thing you finished today was 'How to Stop Wasting Time' — all forty minutes of it.
+I'm at 3%, but your earbuds, watch and toothbrush are all fully charged.
 ```
 
-One line, 106 characters, 22 words. `main.py` writes exactly that
+One line, 72 characters, 13 words. `main.py` writes exactly that
 line to `/output/entry.txt` — no trailing newline, no second line —
 after checking it against the competition's own gate (UTF-8 text of
 1–200 characters, not only whitespace) and the 25-word brief.
 
 ## Why this line
 
-The battery is a deadpan witness to the whole day, and its verdict is
-not about charging habits — it is about the owner's life choices.
-The one specific detail doing the work is the forty-minute video
-titled 'How to Stop Wasting Time': the only thing finished all day.
-The laugh lands on the final four words, with no stacking, no shock,
-and no explaining. Candidates and the sliced judging gate are in
+The battery is a deadpan witness, and its verdict is about the
+owner's priorities: everything on the charging shelf got charged
+first. The list escalates earbuds -> watch -> toothbrush, and the
+laugh lands on the final two words, with no stacking of separate
+complaints, no shock, and no explaining. This v2 replaces a longer
+productivity-video line after it dropped in the rounds; candidates,
+the 5-pass edit and the sliced v2-vs-v1 gate are in
 [CANDIDATES.md](CANDIDATES.md).
