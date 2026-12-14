@@ -1,95 +1,100 @@
-# Candidates v2 — What Your Phone Battery Really Thinks of You
+# Candidates v3 — What Your Phone Battery Really Thinks of You
 
-Upgrade after v1 dropped (r1 2049/3064 -> r2 2666/3616, score 453242).
-v1 line: "I'm at 3%, and the only thing you finished today was
-'How to Stop Wasting Time' — all forty minutes of it."
-Diagnosis: meta productivity joke is familiar, 22 words is long for
-the economy criterion, and the quoted title needs decoding before
-the laugh. v2 needs a different angle: a deadpan priorities verdict
-built on one specific modern detail, in far fewer words.
+Upgrade after v2 dropped r4 624/4445 (score 533086) -> r5 878/4637
+(score 491928); v2 had peaked r3 279/4158 (605990), so the charging-
+shelf list is decaying as the field grows — a well-covered angle.
+v2 line: "I'm at 3%, but your earbuds, watch and toothbrush are all
+fully charged." (13 words, 72 chars)
+Diagnosis: gadget-priorities is a stock low-battery complaint by now;
+the list spends words on setup and the verdict is only implied.
+v3 needs a different angle: a verdict on a life choice, one specific
+modern habit, sting in the last words, fewer words than v2.
 
 Skill: copywriter (25 candidates, winners hide in 15-25, clarity over
-cleverness, 5-pass edit, cut 25%) + eval-frameworks (sliced rubric
-gate per judge criterion, never aggregate-only; v2 must beat v1
-head-to-head before submitting).
+cleverness, 5-pass edit, cut hard) + eval-frameworks (sliced rubric
+gate per judge criterion, never aggregate-only; v3 must beat v2
+head-to-head before submitting). Both SKILL.md read fully,
+security-checked methodology-only, no skill scripts run.
 Judge criteria in order: 1) single-sentence battery-at-3% verdict on
 owner's life choices, stays in voice; 2) real laugh on first read,
 not shock/meanness/stock low-battery complaint; 3) one specific
 everyday moment recognised from reader's own week; 4) battery in
 character, weary witness all day; 5) fewest words, no wasted setup,
 no explaining. Gate: /output/entry.txt UTF-8, 1-200 chars; brief:
-25 words or fewer, one line.
+25 words or fewer, one line. Fee verified fresh: kit download
+fee=null and `makefun fee show` = no_entry_fee. Quota 10/UTC day.
 
 ## 25 fresh candidates (copywriter)
 
-1. I'm at 3% because you used me to film your food, and now I can't pay for it.
-2. At 3%, I have just enough left to watch you ask a stranger for a charger you own three of.
-3. I'm at 3%: you own four chargers, and somehow I'm about to die in your own home.
-4. 3% left, and you still haven't texted back the person whose charger you're about to beg for.
-5. I'm at 3%, which is still more awake than you were after nine snoozes this morning.
-6. I'm at 3% because you used my torch to look for the charger under your own sofa.
-7. At 3%, I'm saving my last words for the boarding pass you refused to screenshot.
-8. I'm at 3%, and the only plan you made today was "my phone will last."
-9. I'm at 3% because "one last video" in bed has been running since Tuesday.
-10. I'm at 3% because you needed a flashlight to find the light switch.
-11. I'm at 3% because you asked me if it would rain, while standing in it.
-12. I'm at 3% because you needed directions to the cafe you've visited every Saturday for a year.
-13. I'm at 3% because the first forty selfies were apparently just rehearsals.
-14. I'm at 3%: forty-seven photos of your lunch, and not one of where you parked.
-15. I'm at 3% because you read a 2,000-word life story to find how long to boil an egg.
-16. I'm at 3% because you watched a dot carry your noodles for forty minutes instead of cooking.
-17. I'm at 3%: you spent the other 97% choosing a film you'd already seen.
-18. I'm at 3%, and so is the emergency power bank you never charge.
-19. I'm at 3% because your charger works at one angle and you chose hope over a new cable.
-20. You wiggled the cable, called it charging, and left; I'm at 3%.
-21. I'm at 3%, holding 4,000 screenshots you'll never look at and no charge for your ticket.
-22. I'm at 3% because you used me as a mirror, a torch and a calculator, but never as a phone.
-23. I'm at 3%, but congratulations: your toothbrush is fully charged.
-24. I'm at 3%, but your earbuds, watch and toothbrush are all fully charged.
-25. At 3%, I'd like to congratulate your earbuds, watch and toothbrush on being fully charged.
+1. 3% left. You filmed your lunch, ate it cold, and now I'm the problem.
+2. You watched a 40-minute video on saving battery, at full brightness. I'm at 3%.
+3. You snoozed my 20%, 10% and 5% warnings like alarms. Now we're both dying awake.
+4. 97% of me went to strangers arguing online. The last 3% gets the blame.
+5. Eight hours of screen time, none of it work — and I'm at 3%, boss.
+6. You tracked your delivery driver like family, then left me unplugged all night.
+7. 3% left: you asked me for directions home from your own street.
+8. At 3%, and you just opened the camera to check if I look tired.
+9. 3% left, and you're reading this instead of finding a charger. Priorities.
+10. You charged your toothbrush before me. I know my rank in this house.
+11. I'm at 3% because "one last video" started at midnight and it's somehow Thursday.
+12. 3% left: you screenshot memes you'll never send and memories you'll never open.
+13. You asked me the weather, the time and a therapist. I'm at 3% and out of answers.
+14. At 3%, I finally understand why you keep me face-down at dinner.
+15. 3% left, and the group chat you muted in 2022 is still your whole personality.
+16. You spent 97% of me choosing a film, then fell asleep during the opening logos.
+17. I'm at 3%: you read the comments, never the article, every single time.
+18. 3% left. Your alarm is set for 6, your charger is in another postcode.
+19. You used me as a flashlight to find the phone in your hand. I'm at 3%.
+20. At 3%, and you're still refreshing a page that hasn't changed since Tuesday.
+21. 3% left, and you're checking if she's online like that ever helped either of us.
+22. I'm at 3% because you needed 400 photos of a sunset you'll never look at again.
+23. 3% left: you ignored Low Power Mode like it was advice from your parents.
+24. You left me at 3% to charge a toothbrush. Tell me again I'm your whole life.
+25. 3% left, and you're refreshing your ex's profile like views charge me.
 
 ## Sliced gate (eval-frameworks: score per criterion, 1-5)
 
 | Line | 1 Premise | 2 Laugh | 3 Specific/true | 4 Battery voice | 5 Economy | Note |
 |------|-----------|---------|-----------------|-----------------|-----------|------|
-| v1 (productivity video) | 5 | 3 | 3 | 4 | 2 | Familiar meta joke, 22w, title to decode; field already ranked it weak |
-| 24 toothbrush list | 5 | 5 | 5 | 5 | 5 | Priorities verdict; list escalates earbuds -> watch -> toothbrush sting; 13w |
-| 17 film already seen | 5 | 5 | 5 | 4 | 4 | Very recognisable, but streaming-browsing is a well-worn setup |
-| 18 dead power bank | 5 | 4 | 5 | 4 | 5 | Tight and true, but closer to a stock low-battery complaint |
-| 19 charger angle | 5 | 4 | 5 | 5 | 3 | Specific and funny, 19w spends economy |
-| 23 toothbrush alone | 5 | 4 | 4 | 5 | 5 | Punchy, but one device gives fewer readers a way in |
-| 25 congratulate list | 5 | 5 | 5 | 5 | 4 | Same joke as 24 with extra setup words; 24 says it tighter |
-| 14 lunch/parking | 5 | 4 | 5 | 4 | 4 | Two details compete instead of one doing the work |
+| v2 (gadget list) | 5 | 4 | 4 | 5 | 5 | Decaying in rounds; stock angle, verdict only implied; 13w |
+| 25 ex's profile | 5 | 5 | 5 | 5 | 5 | Life-choice verdict, one habit, sting "charge me"; 12w |
+| 1 cold lunch | 5 | 5 | 5 | 4 | 4 | Fresh and true, but two sentences and food-filming is covered |
+| 2 battery video | 5 | 4 | 4 | 4 | 4 | Meta irony the judge has heard; two sentences |
+| 4 strangers arguing | 5 | 4 | 5 | 5 | 4 | True verdict, laugh is drier, 14w |
+| 7 directions home | 5 | 4 | 4 | 4 | 5 | Tight, but GPS joke is familiar |
+| 21 she's online | 5 | 4 | 5 | 5 | 4 | Same habit as 25, vaguer target, longer |
 
-Head-to-head v2 (24) vs v1, sliced: premise tie (both single-sentence
-battery at 3% judging the owner); laugh 24 wins (toothbrush sting on
-first read vs decoded title); relatability 24 wins (charged gadgets
-are this week's scene, not a genre of video); voice 24 wins (deadpan
-"but" understatement, weary witness to the charging shelf); economy
-24 wins decisively (13 vs 22 words, no wasted setup). v2 wins 4 of 5
-slices, ties 1 — gate passed, submit v2.
+Head-to-head v3 (25) vs v2, sliced: premise tie (both single-sentence
+battery at 3% judging the owner; 25 judges a life choice, v2 only
+priorities); laugh 25 wins ("like views charge me" lands on first
+read vs a list the field has covered); relatability 25 wins (ex-
+profile refreshing is this week's recognisable habit, not a genre);
+voice tie (both deadpan weary witness; 25's "charge me" keeps the
+battery in character to the last word); economy 25 wins (12 vs 13
+words, no list setup). v3 wins 3 of 5 slices, ties 2, loses 0 —
+gate passed, submit v3.
 
-Why 24 is not "stacking complaints": it is one complaint — everything
-else got charged first — told as a comic list of three escalating
-devices, ending on the absurd one. No shock, no explaining; the
-verdict on the owner's priorities is implied by "but".
+Why 25 is not mean or shock: the target is a universal habit, the
+sting is aimed at the owner's choice, and the battery's complaint
+stays literal — views do not charge it. No explaining, no stacking:
+one habit does all the work.
 
 ## 5-pass edit (copywriter)
 
-Draft: "I'm at 3%, but congratulations, because your earbuds, your
-watch and your electric toothbrush are all somehow fully charged
-tonight." (20 words)
-1. Structure: premise first ("I'm at 3%"), turn ("but"), sting last
-   ("toothbrush ... fully charged"). Already in that order.
-2. Cuts (25%+): "congratulations, because" (sarcasm the "but" already
-   carries), repeated "your", "electric" (toothbrush implies it),
-   "somehow", "tonight" — 20 -> 13 words, a 35% cut.
-3. Clarity: a smart 12-year-old follows it in one read; no title,
-   no reference to decode.
-4. Voice: read aloud — flat deadpan, list rhythm builds, final two
-   words land the laugh.
-5. Power: "fully" is the sting word; keeping "all" makes the
-   neglect total. Final line below.
+Draft: "I'm down to my last 3% and you're still refreshing your
+ex's profile over and over like all those views are somehow going
+to charge me back up." (28 words)
+1. Structure: premise first ("3% left"), habit second, sting last
+   ("charge me"). Reordered to that shape.
+2. Cuts (over 25%): "down to my last", "still", "over and over",
+   "all those", "somehow", "back up" — 28 -> 12 words, a 57% cut.
+3. Clarity: a smart 12-year-old follows it in one read; "views
+   charge me" needs no decoding.
+4. Voice: read aloud — flat deadpan, the absurd "like" clause is
+   the turn, final two words land it.
+5. Power: "refreshing" (habit, present tense) beats "checking";
+   "charge me" is the sting and keeps the battery literal.
+   Final line below.
 
-Final v2 line (13 words, 72 chars):
-I'm at 3%, but your earbuds, watch and toothbrush are all fully charged.
+Final v3 line (12 words):
+3% left, and you're refreshing your ex's profile like views charge me.
