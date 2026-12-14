@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""What Your Phone Battery Really Thinks of You (make.fun entry).
+"""What Your Phone Battery Really Thinks of You (make.fun entry, v2).
 
 One line, 25 words or fewer, written to entry.txt and nothing else:
 no trailing newline, no second line, no explainer. Before writing,
@@ -8,10 +8,10 @@ the program proves the line would pass the competition's own gate
 brief's 25-word limit, and dies loudly instead of shipping a line
 that would fail.
 
-The line is the battery as deadpan witness to the whole day: at 3%
-charge, delivering its verdict on the owner's life choices. The one
-specific detail doing the work is the forty-minute productivity
-video — the only thing finished all day.
+The line is the battery as deadpan witness: at 3% charge, delivering
+its verdict on the owner's priorities. The one specific detail doing
+the work is the charging shelf — earbuds, watch and toothbrush all
+fully charged while the phone dies.
 """
 
 import os
@@ -20,14 +20,12 @@ import sys
 MAX_CHARS = 200
 MAX_WORDS = 25
 
-# Second editing pass: cut the filler ("somehow", "actually") and the
-# flat explanation ("about being productive"); naming the video and
-# saving "all forty minutes of it" for the final beat lands the laugh
-# on the last four words instead of explaining it.
-LINE = (
-    "I'm at 3%, and the only thing you finished today was "
-    "'How to Stop Wasting Time' — all forty minutes of it."
-)
+# Second editing pass (5-pass edit, cut 35%): the draft's
+# "congratulations, because" explained sarcasm the deadpan "but"
+# already carries; repeated "your", "electric", "somehow" and
+# "tonight" were filler. What remains escalates earbuds -> watch ->
+# toothbrush and lands on "fully charged", the sting.
+LINE = "I'm at 3%, but your earbuds, watch and toothbrush are all fully charged."
 
 
 def resolve_output_path():
