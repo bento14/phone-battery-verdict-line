@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""What Your Phone Battery Really Thinks of You (make.fun entry, v2).
+"""What Your Phone Battery Really Thinks of You (make.fun entry, v3).
 
 One line, 25 words or fewer, written to entry.txt and nothing else:
 no trailing newline, no second line, no explainer. Before writing,
@@ -8,10 +8,9 @@ the program proves the line would pass the competition's own gate
 brief's 25-word limit, and dies loudly instead of shipping a line
 that would fail.
 
-The line is the battery as deadpan witness: at 3% charge, delivering
-its verdict on the owner's priorities. The one specific detail doing
-the work is the charging shelf — earbuds, watch and toothbrush all
-fully charged while the phone dies.
+The line is the battery as deadpan witness at 3% charge, delivering
+its verdict on one life choice it has watched all day: the owner
+refreshing an ex's profile as if views could charge it.
 """
 
 import os
@@ -20,12 +19,12 @@ import sys
 MAX_CHARS = 200
 MAX_WORDS = 25
 
-# Second editing pass (5-pass edit, cut 35%): the draft's
-# "congratulations, because" explained sarcasm the deadpan "but"
-# already carries; repeated "your", "electric", "somehow" and
-# "tonight" were filler. What remains escalates earbuds -> watch ->
-# toothbrush and lands on "fully charged", the sting.
-LINE = "I'm at 3%, but your earbuds, watch and toothbrush are all fully charged."
+# Second editing pass (5-pass edit, 28 -> 12 words): "down to my
+# last", "still", "over and over", "somehow" and "back up" were
+# filler explaining a habit "refreshing" already shows. What remains
+# is premise, one recognisable habit, and the sting "charge me" —
+# the battery stays literal to the last word.
+LINE = "3% left, and you're refreshing your ex's profile like views charge me."
 
 
 def resolve_output_path():
